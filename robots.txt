@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fencingcompanyhinckley.co.uk/sitemap.xml
